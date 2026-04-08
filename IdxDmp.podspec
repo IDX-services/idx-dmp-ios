@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'IdxDmp'
-  s.version          = '2.5.0'
+  s.version          = '2.5.1'
   s.summary          = 'IDX DMP iOS SDK'
   s.swift_version    = '5.7'
   s.description      = <<-DESC
