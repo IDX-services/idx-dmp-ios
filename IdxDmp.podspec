@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'IdxDmp'
-  s.version          = '2.5.1'
+  s.version          = '2.6.0'
   s.summary          = 'IDX DMP iOS SDK'
   s.swift_version    = '5.7'
   s.description      = <<-DESC
@@ -16,5 +16,5 @@ Pod::Spec.new do |s|
     :http => "https://raw.githubusercontent.com/IDX-services/idx-dmp-ios/#{s.version}/IdxDmpSdk.xcframework.zip" 
   }
 
-  s.ios.deployment_target = '12.0'
+  s.ios.deployment_target = '15.0'
 end
